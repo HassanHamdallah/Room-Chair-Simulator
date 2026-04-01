@@ -1,6 +1,6 @@
 # Room & Chair Simulator
 
-A Java OOP assignment that models a set of rooms, each containing a randomly generated array of chairs. Displays a summary table with chair color counts per room.
+A Java OOP simple project that models a set of rooms, each containing a randomly generated array of chairs. Displays a summary table with chair color counts per room.
 
 ---
 
